@@ -1,0 +1,69 @@
+/* CSS GLOBAL*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #fdfbfb, #ebedee); /* fundo degradê */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container centralizado tipo cartão */
+#container {
+    background-color: #fff;
+    width: 80%;
+    max-width: 800px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Titulos */
+h1, h2 {
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* Botões rosa arredondados com hover */
+a button, button {
+    background: #ffb6c1;
+    border: none;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+a button:hover, button:hover {
+    background: #ff8fab;
+    transform: scale(1.05);
+}
+
+/* Inputs do formulário */
+input, textarea {
+    width: 80%;
+    max-width: 500px;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+/* Textarea maior */
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Links sem sublinhado */
+a {
+    text-decoration: none;
+}
